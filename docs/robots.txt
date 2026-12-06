@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.delyone.com/sitemap.xml
+Sitemap: https://delyone.com/sitemap.xml
