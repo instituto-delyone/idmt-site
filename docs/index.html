@@ -236,11 +236,98 @@
     @media(max-width:700px){.flagship{margin-top:25px;border-radius:24px}.flagship h2{font-size:clamp(32px,10vw,46px)}.flagship-copy{font-size:14px}.ecosystem-grid{grid-template-columns:1fr}.ecosystem-link{min-height:95px}}
 
   </style>
+  <link rel="apple-touch-icon" href="/assets/logo-idmt.png">
+  <meta name="apple-mobile-web-app-title" content="Instituto Delyone">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <style>
+    /* Landing page and iOS home screen */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      background: #04232e radial-gradient(ellipse at 50% 0, #125969, transparent 680px) no-repeat;
+      color: #f3fcff;
+      color-scheme: dark;
+    }
+    .space { display: none }
+    main { padding: 24px 0 calc(110px + env(safe-area-inset-bottom)) }
+    header {
+      grid-template-areas: "brand language" "logo logo" "eyebrow eyebrow"
+        "title title" "intro intro" "founder directors" "constitution ethics";
+      gap: 12px;
+      align-items: center;
+    }
+    header .language-switch { position: static; grid-area: language; justify-self: end; padding: 3px }
+    header .language-button { min-height: 40px }
+    @media (max-width: 420px) { header .language-label { display: none } }
+    header .brand { justify-self: start; letter-spacing: .04em; min-height: 46px }
+    header .logo-wrap, header .logo-wrap img { width: 160px; height: 160px }
+    header .logo-wrap { margin: 12px auto 0 }
+    header h1 { font-size: clamp(34px, 5vw, 60px); line-height: 1.04; text-wrap: balance }
+    header .eyebrow { margin: 0; line-height: 1.55; text-wrap: balance }
+    header .intro { margin: 0 auto 20px; max-width: 600px; color: #cee5ea; text-wrap: pretty }
+    header [class$="-spotlight"] { margin: 0; width: 100%; height: 100% }
+    header [class$="-spotlight"] > a { width: 100%; max-width: none; height: 100%; margin: 0 }
+    header [class$="-spotlight"] > a, .ecosystem-link, .cards .card, .landing-nav {
+      border: 1px solid #c7f6ff36;
+      background: linear-gradient(125deg, #c6faff14, #77dcff05), #072838db;
+      box-shadow: inset 0 1px #ffffff14, 0 10px 26px #00192229;
+      border-radius: 24px;
+    }
+    .landing-nav {
+      position: fixed;
+      z-index: 20;
+      bottom: calc(12px + env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      padding: 5px;
+      border-radius: 40px;
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      backdrop-filter: blur(22px) saturate(160%);
+    }
+    .landing-nav a {
+      padding: 0 clamp(10px, 3vw, 24px);
+      min-height: 44px;
+      display: grid;
+      place-items: center;
+      color: #efffff;
+      font-weight: 600;
+      font-size: 14px;
+      white-space: nowrap;
+      border-radius: 30px;
+    }
+    .landing-nav a:last-child { color: #04232e; background: #a4f2e9 }
+    main section, header { scroll-margin-top: 16px }
+    html { scroll-padding-bottom: calc(96px + env(safe-area-inset-bottom)) }
+    @media (max-width: 760px) {
+      header {
+        grid-template-columns: minmax(0,1fr);
+        grid-template-areas: "language" "brand" "logo" "eyebrow" "title" "intro"
+          "founder" "directors" "constitution" "ethics";
+      }
+      header .brand, header .language-switch { justify-self: center }
+      header .logo-wrap, header .logo-wrap img { width: 124px; height: 124px }
+      header .logo-wrap { margin: 0 auto }
+      main { padding-top: 12px }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth }
+      header a, .landing-nav a, .cards .card { transition: transform .32s cubic-bezier(.2,1.5,.4,1) }
+      header a:active, .landing-nav a:active, .cards .card:active { transform: scale(.96) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      body *, body *::before, body *::after { animation: none !important; transition: none !important }
+    }
+    @media (prefers-color-scheme: light) {
+      body { background: radial-gradient(ellipse at 50% 0, #237683, transparent 660px), #e6f3f5 }
+      header { background: linear-gradient(155deg, #064250, #092236); padding: 16px; border-radius: 32px }
+      .ecosystem-heading, .ecosystem .ecosystem-heading, footer, footer a { color: #123e4c }
+    }
+  </style>
 </head>
 <body>
   <div class="space" aria-hidden="true"><div class="glow"></div><div class="ring"></div><div class="grid"></div></div>
   <main>
-    <header>
+    <header id="inicio">
 
       <nav class="language-switch" aria-label="Language selector">
         <span class="language-label" id="language-label">Idioma</span>
@@ -296,7 +383,7 @@
     </section>
 
     <div class="question">Qual é o seu objetivo?</div>
-    <section class="cards" aria-label="Escolha seu perfil">
+    <section id="perfis" class="cards" aria-label="Escolha seu perfil">
       <a class="card primary" href="../teleconsulta/"><div class="icon" aria-hidden="true">🩺</div><h2>Sou paciente</h2><p>Quero me consultar e conhecer as opções de atendimento e telemedicina.</p><span class="cta">Ir para consultas <span aria-hidden="true">→</span></span></a>
       <a class="card" href="../profissionais/"><div class="icon" aria-hidden="true">👨‍⚕️</div><h2>Sou médico ou profissional da saúde</h2><p>Quero acessar recursos, ferramentas, educação médica, fórum e projetos do Instituto.</p><span class="cta">Acessar área profissional <span aria-hidden="true">→</span></span></a>
       
@@ -478,6 +565,11 @@
     </section>
     <footer><strong>Instituto Delyone de Medicina, Tecnologia, Desenvolvimento e Pesquisa</strong><br>Uma porta de entrada para diferentes formas de interação com o ecossistema IDMT.</footer>
   </main>
+  <nav class="landing-nav" aria-label="Navegação">
+    <a href="#inicio">Início</a>
+    <a href="#ecosystem-title">Recursos</a>
+    <a href="#perfis">Acessar</a>
+  </nav>
 
   <script>
     (() => {
@@ -487,7 +579,8 @@
           "description": "Choose how you would like to access the Delyone Institute for Medicine, Technology, Development and Research.",
           "brandLabel": "Access the Delyone Institute home page",
           "founderAria": "Meet the founder of the Delyone Institute",
-          "founderKicker": "Meet the founder",\n          "directorsKicker": "Meet the board",
+          "founderKicker": "Meet the founder",
+          "directorsKicker": "Meet the board",
           "founderRole": "Founder of the Delyone Institute of Medicine and Technology",
           "constitutionAria": "Read the Constitution of the Federative Republic of Brazil",
           "constitutionKicker": "Know your rights",
@@ -527,7 +620,8 @@
           "description": "Escolha como você deseja acessar o Instituto Delyone de Medicina, Tecnologia, Desenvolvimento e Pesquisa.",
           "brandLabel": "Acessar a página principal do Instituto Delyone",
           "founderAria": "Conheça o fundador do Instituto Delyone",
-          "founderKicker": "Conheça o fundador",\n          "directorsKicker": "Conheça a diretoria",
+          "founderKicker": "Conheça o fundador",
+          "directorsKicker": "Conheça a diretoria",
           "founderRole": "Fundador do Instituto Delyone de Medicina e Tecnologia",
           "constitutionAria": "Conheça a Constituição Federal do Brasil",
           "constitutionKicker": "Conheça seus direitos",
@@ -566,7 +660,8 @@
       const selectors = {
         "brandLabel": ".brand",
         "founderAria": ".founder-card",
-        "founderKicker": ".founder-card-kicker",\n        "directorsKicker": ".directors-card-kicker",
+        "founderKicker": ".founder-card-kicker",
+        "directorsKicker": ".directors-card-kicker",
         "founderRole": ".founder-card-copy > span:last-of-type",
         "constitutionAria": ".constitution-card",
         "constitutionKicker": ".constitution-card-kicker",
@@ -607,6 +702,11 @@
         if (element) originals.set(key, element.innerHTML);
       });
       function setLanguage(language) {
+        const navigation = document.querySelector(".landing-nav");
+        const english = language === "en";
+        navigation.setAttribute("aria-label", english ? "Navigation" : "Navegação");
+        const labels = english ? ["Home", "Resources", "Access"] : ["Início", "Recursos", "Acessar"];
+        navigation.querySelectorAll("a").forEach((link, index) => link.textContent = labels[index]);
         const dictionary = translations[language] || translations["pt-BR"];
         Object.entries(selectors).forEach(([key, selector]) => {
           const element = document.querySelector(selector);
