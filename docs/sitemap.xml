@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.delyone.com/</loc></url>
-  <url><loc>https://www.delyone.com/contato/</loc></url>
-  <url><loc>https://www.delyone.com/contato-recebido/</loc></url>
-  <url><loc>https://www.delyone.com/pesquisas/</loc></url>
+  <url><loc>https://delyone.com/</loc></url>
+  <url><loc>https://delyone.com/instituto/</loc></url>
+  <url><loc>https://delyone.com/founder/</loc></url>
+  <url><loc>https://delyone.com/membros/</loc></url>
+  <url><loc>https://delyone.com/contato/</loc></url>
+  <url><loc>https://delyone.com/pesquisas/</loc></url>
 </urlset>
