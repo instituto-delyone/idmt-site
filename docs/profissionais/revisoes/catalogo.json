@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "title": "Gastroenterite aguda e desidratação na infância",
+    "topic": "Gastroenterologia pediátrica",
+    "slug": "pediatria/2026-12-09.html",
+    "summary": "Gastroenterite, desidratação, reidratação oral, distúrbios hidroeletrolíticos e diagnóstico diferencial.",
+    "questions": 5,
+    "status": "Produzido com auxílio de IA · revisão clínica pendente"
+  },
+  {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "title": "Doenças exantemáticas na infância",
+    "topic": "Infectologia pediátrica",
+    "slug": "pediatria/2026-12-08.html",
+    "summary": "Sarampo, rubéola, eritema infeccioso, roséola, escarlatina, varicela e doença de Kawasaki.",
+    "questions": 5,
+    "status": "Produzido com auxílio de IA · revisão clínica pendente"
+  },
+  {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "title": "Síndromes urinárias em pediatria",
+    "topic": "Nefrologia pediátrica",
+    "slug": "pediatria/2026-12-07.html",
+    "summary": "Síndrome nefrótica, glomerulonefrite pós-estreptocócica, nefropatia por IgA, SHU e infecção urinária.",
+    "questions": 5,
+    "status": "Produzido com auxílio de IA · revisão clínica pendente"
+  },
+  {
+    "id": "2026-12-06",
+    "date": "2026-12-06",
+    "title": "Doenças das vias aéreas inferiores em pediatria",
+    "topic": "Pneumologia pediátrica",
+    "slug": "pediatria/2026-12-06.html",
+    "summary": "Bronquiolite, pneumonia adquirida na comunidade, asma e principais diagnósticos diferenciais.",
+    "questions": 5,
+    "status": "Produzido com auxílio de IA · revisão clínica pendente"
+  }
+]
