@@ -179,7 +179,65 @@
         transition: none !important;
       }
     }
-  </style>
+  
+    main, .site-footer {
+      --paper: #04232e;
+      --ink: #f3fcff;
+      --muted: #c5dee6;
+      --line: #c7f6ff36;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    main {
+      background-image: radial-gradient(ellipse at 50% 0, #104858, transparent 850px);
+    }
+    main :is(.panel, .medicine-tele, .memorial-programacao, .ip-hub) {
+      background: linear-gradient(145deg, #164757, #092936);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+    }
+    main .ip-hub { padding: clamp(16px, 4vw, 24px) }
+    main :is(.small-card, .ip-card, .prof, .memorial-links a) {
+      background: #d6f9ff0d;
+      color: var(--ink);
+      border-color: var(--line);
+      border-radius: 18px;
+    }
+    main :is(.small-card, .ip-card, .prof, .medicine-tele, .memorial-programacao) :is(p, span:not(.maturity):not(.kicker)) {
+      color: var(--muted);
+    }
+    main :is(.go, .kicker, .memorial-project-link), .site-footer a {
+      color: #a4f2e9;
+    }
+    main .prof-name { color: #a4f2e9 !important }
+    main :is(.go, .memorial-project-link) {
+      background: #0e3746;
+      border-color: var(--line);
+    }
+    main :is(.small-card, .ip-card, .prof-link, .memorial-links a):hover {
+      background: #b9f3ff22;
+    }
+    main a:focus-visible, .site-footer a:focus-visible {
+      outline: 2px solid #a4f2e9;
+      outline-offset: 3px;
+    }
+    .site-footer {
+      border-top: 1px solid var(--line);
+      gap: 8px;
+      padding-top: 22px;
+      padding-inline: 16px;
+      text-align: center;
+    }
+    @media (max-width: 560px) {
+      main { padding-top: 36px; padding-bottom: 42px }
+      main .memorial-links { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+      main .memorial-links a { display: grid; place-items: center; min-height: 44px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      main a { transition: none !important }
+      main a:hover { transform: none !important }
+    }
+</style>
 </head>
 <body>
   <section class="hybrid-hero" id="inicio">
