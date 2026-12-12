@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-12-ginecologia-obstetricia",
+    "date": "2026-12-12",
+    "title": "Síndromes hipertensivas da gestação",
+    "topic": "Ginecologia e Obstetrícia — Obstetrícia",
+    "slug": "ginecologia-obstetricia/2026-12-12.html",
+    "summary": "Pré-eclâmpsia, eclâmpsia, HELLP, diagnóstico, manejo e prevenção.",
+    "questions": 5,
+    "status": "Produzido com auxílio de IA · revisão clínica humana pendente"
+  },
+  {
+    "id": "2026-12-12-clinica-medica",
+    "date": "2026-12-12",
+    "title": "Insuficiência cardíaca",
+    "topic": "Clínica Médica — Cardiologia",
+    "slug": "clinica-medica/2026-12-12.html",
+    "summary": "Fisiopatologia, fenótipos pela FEVE, diagnóstico, quatro pilares terapêuticos e descompensação aguda.",
+    "questions": 5,
+    "status": "Produzido com auxílio de IA · revisão clínica humana pendente"
+  },
+  {
     "id": "2026-12-11",
     "date": "2026-12-11",
     "title": "Hiperbilirrubinemia neonatal",
