@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-16-clinica-medica",
+    "date": "2026-12-16",
+    "title": "Doença pulmonar obstrutiva crônica — DPOC",
+    "topic": "Clínica Médica — Pneumologia",
+    "slug": "clinica-medica/2026-12-16.html",
+    "summary": "Fisiopatologia, diagnóstico espirométrico, manejo estável e agudo, atualização GOLD 2027 e evidências sobre obstrução leve.",
+    "questions": 5,
+    "status": "Produzido com auxílio de IA · revisão clínica humana pendente"
+  },
+  {
     "id": "2026-12-12-ginecologia-obstetricia",
     "date": "2026-12-12",
     "title": "Síndromes hipertensivas da gestação",
