@@ -1,0 +1,45 @@
+/* Vínculo institucional de prestação de serviços — sem indicação de endosso. */
+.idmt-relationship {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(18px, 3vw, 34px);
+  margin: 28px 0;
+  padding: clamp(20px, 4vw, 32px);
+  background: #fff;
+  color: #10243b;
+  border: 1px solid #d9e5f2;
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(23, 59, 110, .07);
+}
+.idmt-relationship__logo {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+.idmt-relationship__copy h2 {
+  color: #1a3b73;
+  font-size: clamp(1.15rem, 2.3vw, 1.55rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.2;
+  margin: 0 0 9px;
+}
+.idmt-relationship__copy p {
+  color: #334b64;
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0;
+}
+@media (max-width: 560px) {
+  .idmt-relationship {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    text-align: center;
+  }
+  .idmt-relationship__logo { max-width: 150px; }
+}
